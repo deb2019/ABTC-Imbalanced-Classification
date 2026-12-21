@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.3 (2026-12-21)
+
+Release accompanying the second revision of the manuscript. The main-experiment code and results are unchanged.
+
+**Added**
+- `cost_rerun/`: re-run of the 17 cost datasets of Table 6 with the main-experiment protocol, comparing Path B (α tuned), the classical Bayes rule with α = 0, and the Bayes rule on an uncalibrated logistic regression (Supplementary Table S7b). Includes the run script, the analysis script (Wilcoxon signed-rank tests on the total cost per dataset with Holm adjustment), per-fold results, summary, test results and pinned requirements.
+
+**Changed**
+- README: the joint (α, τ) search is described as the evaluated implementation, with the equivalent single-threshold search; α = 0 is recommended for Path B unless a deployment prior is specified; the timing note states that a single-threshold search is about 20 times faster.
+
 ## 1.2.1 (2026-10-25)
 
 **Corrected**

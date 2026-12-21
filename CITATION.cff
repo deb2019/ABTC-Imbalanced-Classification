@@ -1,9 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "ABTC: Adaptive Bayesian Thresholding Classifier"
-version: "1.2.1"
-date-released: "2026-10-25"
-doi: "10.5281/zenodo.23624491"
+version: "1.2.3"
+date-released: "2026-12-21"
 repository-code: "https://github.com/deb2019/ABTC-Imbalanced-Classification"
 license: MIT
 authors:

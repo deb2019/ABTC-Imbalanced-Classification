@@ -3,7 +3,7 @@
 Code, configuration and results for the paper *Adaptive Bayesian Thresholding for Metric and Cost Driven Decisions in Imbalanced Binary Classification* (Roy D., Roy A., Sahu B., Roy U.).
 
 - Repository: https://github.com/deb2019/ABTC-Imbalanced-Classification
-- Zenodo archive: the DOI of this release (v1.2.1) is listed under "Versions" on the Zenodo record. Previous release v1.2.0: https://doi.org/10.5281/zenodo.23610933
+- Zenodo archive: the DOI of this release (v1.2.3) is listed under "Versions" on the Zenodo record. Previous releases: v1.2.2 https://doi.org/10.5281/zenodo.23701156, v1.2.1 https://doi.org/10.5281/zenodo.23624491, v1.2.0 https://doi.org/10.5281/zenodo.23610933
 - Earlier release v1.1.0: https://doi.org/10.5281/zenodo.20728733
 
 ABTC selects a decision threshold for a binary classifier in three steps: isotonic calibration of the predicted probabilities, a prior adjustment of the calibrated probability controlled by an exponent α, and a threshold τ chosen for a target metric (Path A) or set from misclassification costs (Path B).
@@ -23,11 +23,11 @@ p_adj = (p / π^α) / (p / π^α + (1 − p) / (1 − π)^α)      i.e.   logit(
 
 **Effective threshold.** p_adj ≥ τ is the same decision as p ≥ t(α, τ) = σ(logit τ − α·L). Every (α, τ) pair is therefore one threshold on the calibrated probability (`abtc.effective_threshold`; Supplementary Proposition S1).
 
-**Path A (metric-driven).** Joint grid over 27 values of α in [0.1, 3.0] and 20 values of τ in [0.01, 0.99] (540 candidates), maximising F1, F2, G-mean, MCC or balanced accuracy on a validation split.
+**Path A (metric-driven).** Joint grid over 27 values of α in [0.1, 3.0] and 20 values of τ in [0.01, 0.99] (540 candidates), maximising F1, F2, G-mean, MCC or balanced accuracy on a validation split. This is the implementation evaluated in the paper. Because every (α, τ) pair is one threshold, the joint search is not needed for metric-driven decisions: a single-threshold search over the same induced thresholds (same candidate order and tie-breaking) gives identical selections, and a uniform single-threshold grid of the same size gave practically equivalent mean test scores (within ±0.005; Supplementary S2) at lower cost.
 
-**Path B (cost-driven).** τ* = C_FP / (C_FP + C_FN); α is searched over the same 27 values (27 candidates). If the calibrated probability equals the true posterior P(Y = 1 | x) and the deployment population differs from the training population at most in its class prior, then α = 0 gives the Bayes rule for the stated costs when the priors agree, and a non-zero α corresponds to assuming a different deployment prior (Supplementary Proposition S2). Isotonic calibration does not guarantee these assumptions; with a calibrated score the rule is optimal only among rules that use that score.
+**Path B (cost-driven).** τ* = C_FP / (C_FP + C_FN); α is searched over the same 27 values (27 candidates). If the calibrated probability equals the true posterior P(Y = 1 | x) and the deployment population differs from the training population at most in its class prior, then α = 0 gives the Bayes rule for the stated costs when the priors agree, and a non-zero α corresponds to assuming a different deployment prior (Supplementary Proposition S2). Isotonic calibration does not guarantee these assumptions; with a calibrated score the rule is optimal only among rules that use that score. The paper's experiments tuned α; on the 17 cost datasets this did not lower the cost relative to α = 0, the classical Bayes rule (Supplementary Tables S6–S7b, `cost_rerun/`). α = 0 is therefore the recommended setting unless a deployment class prior is specified, in which case α = 1 − logit(π′)/logit(π). The library code is unchanged, so that the published results can be reproduced.
 
-**Search cost.** The original implementation builds one confusion matrix per candidate (median 5.5 s per fold over 20 datasets). `joint_alpha_tau_search_fast` evaluates the same 540 candidates with sorted scores and binary search (median 8 ms per fold). Supplementary Table S10 gives the full timing.
+**Search cost.** The original implementation builds one confusion matrix per candidate (median 5.5 s per fold over 20 datasets). `joint_alpha_tau_search_fast` evaluates the same 540 candidates with sorted scores and binary search (median 8 ms per fold). A single-threshold search over 540 candidates takes a median of 0.41 ms, about 20 times less; ABTC is therefore not faster than conventional threshold optimization, and its search cost is small only relative to model fitting (147 ms). Supplementary Table S10 gives the full timing.
 
 ---
 
@@ -52,6 +52,10 @@ ABTC/
 │  ├─ ABTC_PriorShift.ipynb
 │  ├─ abtc_priorshift.py
 │  └─ ABTC_priorshift_summary.xlsx
+├─ cost_rerun/                  Path B vs classical Bayes rule under the main protocol (Supplementary Table S7b)
+│  ├─ run_pathb_main_protocol.py
+│  ├─ analyze_pathb.py
+│  └─ pathB_main_protocol_*.csv
 ├─ leakage/                     single-feature leakage sensitivity (Supplementary S8)
 │  ├─ leakage_sensitivity.py
 │  ├─ main_results_long.csv
@@ -121,6 +125,8 @@ alpha, tau_star, neg_cost, n_eval = alpha_search_analytical_tau(
 **Ablation and revision experiments** (Supplementary S1–S4, S6): open `ablation/ABTC_Ablation_Final.ipynb`, set the data folder in the configuration cell and run all cells. Finished datasets are cached, so an interrupted run can be restarted. The published output is `ablation/ABTC_ablation_summary.xlsx` (configuration hash b1ed3987). Unlike the main experiment, this code fits imputation and scaling inside each training subset (`SCALE_WITHIN_FOLD = True`). The ablation results are not a re-run of the main experiment and do not replace its numbers.
 
 **Known change of class prior** (Supplementary S5, Tables S8–S9): open `priorshift/ABTC_PriorShift.ipynb` in the same folder as the ablation notebook and run all cells. Test folds are resampled by class to a new positive rate, and the cost of ABTC with α set from the known prior is compared with four other rules. The published output is `priorshift/ABTC_priorshift_summary.xlsx`.
+
+**Path B against the classical Bayes rule** (Supplementary Table S7b): `python cost_rerun/run_pathb_main_protocol.py <data_folder> <output_folder>`, then `python cost_rerun/analyze_pathb.py <output_folder>`. It re-runs the 17 cost datasets of Table 6 with the main-experiment protocol and compares Path B (α tuned), the Bayes rule with α = 0 and the Bayes rule on an uncalibrated logistic regression; one documented exception (a non-numeric date column removed from the Insurance Fraud file) is described in `cost_rerun/README.md`.
 
 **Leakage sensitivity** (Supplementary Tables S14–S16): `cd leakage && python leakage_sensitivity.py`. It reads `main_results_long.csv` and needs no data files.
 
