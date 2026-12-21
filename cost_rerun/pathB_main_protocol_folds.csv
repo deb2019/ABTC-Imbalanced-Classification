@@ -1,0 +1,171 @@
+dataset,file,r,fold,alpha_B1,B1,B2,B4
+PIMA Indian,pima_diabetes.csv,5,0,0.1,26.0,26.0,26.0
+PIMA Indian,pima_diabetes.csv,5,1,1.4384615384615385,28.0,30.0,30.0
+PIMA Indian,pima_diabetes.csv,5,2,0.6576923076923077,34.0,43.0,39.0
+PIMA Indian,pima_diabetes.csv,5,3,0.21153846153846154,26.0,31.0,25.0
+PIMA Indian,pima_diabetes.csv,5,4,0.5461538461538461,34.0,38.0,42.0
+PIMA Indian,pima_diabetes.csv,5,5,0.1,25.0,24.0,23.0
+PIMA Indian,pima_diabetes.csv,5,6,1.4384615384615385,37.0,34.0,35.0
+PIMA Indian,pima_diabetes.csv,5,7,0.1,34.0,34.0,33.0
+PIMA Indian,pima_diabetes.csv,5,8,0.32307692307692304,38.0,34.0,34.0
+PIMA Indian,pima_diabetes.csv,5,9,1.4384615384615385,38.0,36.0,42.0
+Hepatitis C,HCV_data_imb.csv,10,0,0.1,104.0,104.0,105.0
+Hepatitis C,HCV_data_imb.csv,10,1,0.1,105.0,105.0,105.0
+Hepatitis C,HCV_data_imb.csv,10,2,0.5461538461538461,105.0,105.0,105.0
+Hepatitis C,HCV_data_imb.csv,10,3,0.1,105.0,105.0,105.0
+Hepatitis C,HCV_data_imb.csv,10,4,0.1,104.0,104.0,105.0
+Hepatitis C,HCV_data_imb.csv,10,5,0.1,105.0,105.0,105.0
+Hepatitis C,HCV_data_imb.csv,10,6,0.1,105.0,105.0,105.0
+Hepatitis C,HCV_data_imb.csv,10,7,0.1,105.0,105.0,105.0
+Hepatitis C,HCV_data_imb.csv,10,8,0.21153846153846154,115.0,115.0,105.0
+Hepatitis C,HCV_data_imb.csv,10,9,0.1,104.0,104.0,104.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,0,0.1,16.0,16.0,15.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,1,0.1,17.0,17.0,17.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,2,0.1,15.0,15.0,64.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,3,1.3269230769230769,16.0,14.0,15.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,4,0.1,14.0,14.0,16.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,5,0.1,14.0,14.0,16.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,6,0.1,16.0,16.0,16.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,7,0.1,12.0,12.0,14.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,8,0.1,15.0,15.0,15.0
+Cirrhosis Patient,cirrhosis_preprocessed_binary.csv,25,9,0.1,13.0,13.0,14.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,0,0.1,119.0,118.0,121.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,1,0.1,110.0,108.0,114.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,2,0.1,121.0,114.0,131.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,3,0.1,113.0,118.0,112.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,4,0.1,127.0,128.0,133.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,5,0.1,101.0,98.0,101.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,6,0.4346153846153846,139.0,136.0,149.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,7,0.21153846153846154,138.0,134.0,130.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,8,0.1,112.0,111.0,108.0
+Airbnb Fraud Detection,preprocessed_airbnb_fraud.csv,5,9,0.21153846153846154,133.0,136.0,137.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,0,0.1,54.0,46.0,43.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,1,0.1,66.0,58.0,55.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,2,0.21153846153846154,108.0,89.0,86.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,3,0.1,101.0,101.0,100.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,4,0.1,81.0,80.0,78.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,5,0.1,151.0,144.0,140.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,6,0.1,91.0,96.0,97.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,7,0.1,70.0,65.0,72.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,8,0.1,72.0,71.0,71.0
+Credit Card Fraud,CreditCard_50000_492.csv,10,9,0.1,61.0,59.0,55.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,0,0.1,72.0,65.0,75.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,1,1.8846153846153846,74.0,72.0,74.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,2,0.1,82.0,78.0,88.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,3,1.2153846153846155,72.0,76.0,73.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,4,0.4346153846153846,63.0,58.0,74.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,5,0.21153846153846154,70.0,64.0,75.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,6,1.55,75.0,58.0,75.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,7,1.6615384615384614,75.0,65.0,74.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,8,1.8846153846153846,73.0,85.0,76.0
+Insurance Fraud,Preprocessed_Fraud_Insurance.csv,15,9,0.1,83.0,83.0,74.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,0,0.21153846153846154,66.0,72.0,62.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,1,0.4346153846153846,72.0,63.0,61.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,2,0.32307692307692304,62.0,54.0,45.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,3,0.1,40.0,49.0,56.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,4,0.21153846153846154,48.0,51.0,49.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,5,0.21153846153846154,46.0,39.0,52.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,6,0.1,44.0,39.0,44.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,7,0.1,55.0,53.0,60.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,8,0.1,81.0,74.0,74.0
+Android Malware,AndroidMalware_Imbalanced.csv,5,9,0.21153846153846154,59.0,62.0,58.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,0,0.1,132.0,131.0,124.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,1,0.1,117.0,113.0,128.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,2,0.21153846153846154,122.0,118.0,120.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,3,0.1,135.0,131.0,142.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,4,0.1,124.0,122.0,124.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,5,0.1,122.0,123.0,129.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,6,0.32307692307692304,107.0,99.0,117.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,7,0.1,133.0,141.0,148.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,8,0.1,108.0,108.0,121.0
+Malicious URL Detection,Phishing_Imb_Pre.csv,5,9,0.32307692307692304,137.0,149.0,139.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,0,0.1,9.0,9.0,8.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,1,0.1,1.0,0.0,0.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,2,0.4346153846153846,5.0,2.0,2.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,3,0.1,0.0,0.0,0.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,4,0.1,1.0,1.0,1.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,5,0.1,4.0,6.0,4.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,6,0.1,6.0,6.0,6.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,7,0.1,7.0,7.0,4.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,8,0.1,4.0,4.0,4.0
+Network Traffic Samples,rt_iot_binary_preprocessed_5037.csv,3,9,0.1,0.0,3.0,3.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,0,0.4346153846153846,21.0,20.0,20.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,1,0.1,36.0,35.0,34.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,2,0.1,21.0,21.0,19.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,3,0.21153846153846154,9.0,7.0,10.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,4,0.1,15.0,15.0,18.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,5,0.1,8.0,8.0,8.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,6,0.32307692307692304,20.0,22.0,23.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,7,0.1,7.0,7.0,7.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,8,0.32307692307692304,31.0,26.0,27.0
+Rice Cammeo and Osmancik,rice_binary_more_imbalanced.csv,3,9,0.1,22.0,20.0,24.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,0,0.1,51.0,56.0,55.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,1,0.1,50.0,47.0,53.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,2,0.21153846153846154,59.0,69.0,67.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,3,0.21153846153846154,77.0,72.0,70.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,4,0.32307692307692304,45.0,48.0,63.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,5,0.1,49.0,44.0,48.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,6,0.1,68.0,69.0,72.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,7,0.32307692307692304,61.0,54.0,57.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,8,0.1,62.0,52.0,56.0
+Cannabis Addiction,cannabis_preprocessed.csv,5,9,0.1,68.0,66.0,65.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,0,0.1,1.0,1.0,18.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,1,0.1,0.0,0.0,18.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,2,0.1,5.0,5.0,16.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,3,0.1,1.0,1.0,14.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,4,0.1,0.0,0.0,23.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,5,0.1,2.0,2.0,23.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,6,0.1,0.0,0.0,13.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,7,0.1,0.0,0.0,15.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,8,0.1,0.0,0.0,17.0
+Drug Overdose,DrugOverdose_Preprocessed.csv,10,9,0.1,0.0,0.0,16.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,0,0.1,208.0,208.0,208.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,1,0.1,208.0,208.0,208.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,2,0.1,208.0,208.0,208.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,3,0.1,208.0,208.0,208.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,4,0.1,208.0,208.0,208.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,5,0.1,208.0,208.0,208.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,6,0.1,207.0,207.0,207.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,7,0.1,207.0,207.0,207.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,8,0.1,207.0,207.0,207.0
+Cancer Risk,SmokingCancer_Preprocessed.csv,25,9,0.1,207.0,207.0,207.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,0,0.1,53.0,52.0,55.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,1,0.1,48.0,46.0,45.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,2,0.1,45.0,53.0,50.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,3,0.1,28.0,33.0,37.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,4,0.21153846153846154,44.0,47.0,45.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,5,0.1,40.0,38.0,39.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,6,0.1,39.0,33.0,39.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,7,0.1,58.0,56.0,57.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,8,0.21153846153846154,52.0,50.0,48.0
+Air Pressure System Failure,aps_failure_reduced_30k.csv,2,9,0.1,36.0,34.0,34.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,0,0.1,63.0,60.0,59.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,1,0.1,86.0,81.0,86.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,2,0.1,82.0,82.0,79.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,3,0.1,73.0,73.0,74.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,4,0.1,75.0,69.0,69.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,5,0.1,66.0,62.0,78.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,6,0.1,84.0,85.0,96.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,7,0.21153846153846154,109.0,110.0,114.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,8,0.1,71.0,77.0,83.0
+Anomaly Pulser System (HTRU2),HTRU_2_preprocessed.csv,3,9,0.1,67.0,69.0,73.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,0,0.1,5.0,5.0,5.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,1,0.1,5.0,5.0,5.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,2,0.1,5.0,5.0,5.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,3,0.1,5.0,5.0,5.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,4,0.1,10.0,10.0,10.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,5,0.1,0.0,0.0,0.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,6,0.1,10.0,10.0,10.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,7,0.1,0.0,0.0,0.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,8,0.1,5.0,5.0,5.0
+Machine Failure (CNC),ai4i2020_preprocessed.csv,5,9,0.1,0.0,0.0,0.0
+Airline Reviews,prep_airlines_reviews.csv,3,0,0.4346153846153846,35.0,33.0,33.0
+Airline Reviews,prep_airlines_reviews.csv,3,1,0.1,56.0,51.0,53.0
+Airline Reviews,prep_airlines_reviews.csv,3,2,0.1,37.0,37.0,37.0
+Airline Reviews,prep_airlines_reviews.csv,3,3,0.21153846153846154,33.0,32.0,34.0
+Airline Reviews,prep_airlines_reviews.csv,3,4,0.32307692307692304,50.0,54.0,52.0
+Airline Reviews,prep_airlines_reviews.csv,3,5,0.6576923076923077,54.0,51.0,50.0
+Airline Reviews,prep_airlines_reviews.csv,3,6,0.1,47.0,50.0,48.0
+Airline Reviews,prep_airlines_reviews.csv,3,7,0.6576923076923077,47.0,52.0,50.0
+Airline Reviews,prep_airlines_reviews.csv,3,8,0.1,44.0,47.0,43.0
+Airline Reviews,prep_airlines_reviews.csv,3,9,0.21153846153846154,64.0,60.0,60.0

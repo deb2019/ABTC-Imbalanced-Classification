@@ -1,0 +1,21 @@
+{
+ "PIMA Indian": [],
+ "Hepatitis C": [],
+ "Cirrhosis Patient": [],
+ "Airbnb Fraud Detection": [],
+ "Credit Card Fraud": [],
+ "Insurance Fraud": [
+  "incident_date"
+ ],
+ "Android Malware": [],
+ "Malicious URL Detection": [],
+ "Network Traffic Samples": [],
+ "Rice Cammeo and Osmancik": [],
+ "Cannabis Addiction": [],
+ "Drug Overdose": [],
+ "Cancer Risk": [],
+ "Air Pressure System Failure": [],
+ "Anomaly Pulser System (HTRU2)": [],
+ "Machine Failure (CNC)": [],
+ "Airline Reviews": []
+}
